@@ -22,7 +22,7 @@ These lines are rewritten every six hours by [`build_readme.py`](build_readme.py
 which reads each demo's own `/metrics` or `/stats`.
 
 <!-- live starts -->
-_Fetched 2026-12-13 21:43 UTC._
+_Fetched 2026-12-14 14:13 UTC._
 
 - **go-tsdb** did not answer (URLError).
 - **jlsm** did not answer (URLError).
